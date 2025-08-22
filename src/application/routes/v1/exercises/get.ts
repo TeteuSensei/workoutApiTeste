@@ -1,7 +1,7 @@
-import MuscleControllerFactory from "../../../controller/factories/muscle-controller-factory"
+import ExercisesControllerFactory from "../../../controller/factories/exercises-controller-factory"
 
 const get = async (req, res) => {
-    const controller = MuscleControllerFactory.create()
+    const controller = ExercisesControllerFactory.create()
     controller.execute(req, res)
 }
 
